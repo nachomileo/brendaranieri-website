@@ -25,6 +25,7 @@ source_folders = {
     "senora-de-hierro": "33", "el-viajero": "34", "la-forma-del-agua-quieta-obra": "35",
     "vasija-con-asas-iii": "36",
     "lo-velado-obra": "37", "lo-atamos-con-alambre-obra": "38", "fuente-agua-quieta": "39",
+    "ctonia": "40",
 }
 
 preferred_covers = {
@@ -52,6 +53,7 @@ preferred_covers = {
     "vasija-con-asas-iii": "P1210011.jpg",
     "lo-velado-obra": "08.webp", "lo-atamos-con-alambre-obra": "IMG_1736.jpeg",
     "fuente-agua-quieta": "La forma del agua quieta_072026_Brenda Ranieri_Lapislazuli_53.png",
+    "ctonia": "Ctonia_Brenda Ranieri1.png",
 }
 
 image_extensions = {".jpg", ".jpeg", ".png", ".webp", ".gif"}
@@ -67,7 +69,7 @@ for slug, folder in source_folders.items():
         files.remove(cover)
         files.insert(0, cover)
     manifest[slug] = [
-        {**known_items.get(name, {}), "source": name, "alt": known_items.get(name, {}).get("alt", f"Obra {folder}, vista {index + 1}"), "width": known_items.get(name, {}).get("width", 0), "height": known_items.get(name, {}).get("height", 0)}
+        {**known_items.get(name, {}), "source": name, "alt": known_items.get(name, {}).get("alt", f"Ctonia de Brenda Ranieri, vista {index + 1}" if slug == "ctonia" else f"Obra {folder}, vista {index + 1}"), "width": known_items.get(name, {}).get("width", 0), "height": known_items.get(name, {}).get("height", 0)}
         for index, name in enumerate(files)
     ]
     assign_filenames(manifest[slug])

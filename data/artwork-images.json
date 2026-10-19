@@ -1119,5 +1119,49 @@
       "height": 1800,
       "file": "la-forma-del-agua-quieta-brenda-ranieri-lapislazuli4.webp"
     }
+  ],
+  "ctonia": [
+    {
+      "source": "Ctonia_Brenda Ranieri1.png",
+      "alt": "Ctonia de Brenda Ranieri, vista 1",
+      "width": 2400,
+      "height": 1800,
+      "file": "ctonia-brenda-ranieri1.webp"
+    },
+    {
+      "source": "Postnaturaleza_Brenda Ranieri_2.png",
+      "alt": "Ctonia de Brenda Ranieri, vista 2",
+      "width": 2400,
+      "height": 1800,
+      "file": "postnaturaleza-brenda-ranieri-2.webp"
+    },
+    {
+      "source": "Ctonia_Brenda Ranieri3.png",
+      "alt": "Ctonia de Brenda Ranieri, vista 3",
+      "width": 2400,
+      "height": 1800,
+      "file": "ctonia-brenda-ranieri3.webp"
+    },
+    {
+      "source": "Ctonia_Brenda Ranieri2.png",
+      "alt": "Ctonia de Brenda Ranieri, vista 4",
+      "width": 2400,
+      "height": 1800,
+      "file": "ctonia-brenda-ranieri2.webp"
+    },
+    {
+      "source": "Ctonia_Brenda Ranieri4.png",
+      "alt": "Ctonia de Brenda Ranieri, vista 5",
+      "width": 2400,
+      "height": 1800,
+      "file": "ctonia-brenda-ranieri4.webp"
+    },
+    {
+      "source": "Postnaturaleza_Brenda Ranieri_12.png",
+      "alt": "Ctonia de Brenda Ranieri, vista 6",
+      "width": 2400,
+      "height": 1800,
+      "file": "postnaturaleza-brenda-ranieri-12.webp"
+    }
   ]
 }

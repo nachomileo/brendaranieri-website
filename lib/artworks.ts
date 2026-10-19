@@ -11,6 +11,7 @@ export type Artwork = {
   kind?: "single" | "family";
   edition?: string;
   images?: ArtworkImage[];
+  statement?: string[];
 };
 
 const images = imageManifest as Record<string, Omit<ArtworkImage, "src">[]>;
@@ -65,6 +66,23 @@ const artworkRecords: Artwork[] = [
   { slug: "lo-velado-obra", title: "Lo velado", year: "2025", material: "Pasta refractaria, esmaltes de formulación propia, metal e instalación hidráulica", dimensions: "—", edition: "Pieza única", className: "object-5", kind: "single", images: withImages("lo-velado-obra") },
   { slug: "lo-atamos-con-alambre-obra", title: "Lo atamos con alambre", year: "2026", material: "Cerámica, hormigón, plástico reciclado, diferentes tipos de metal e instalación hidráulica", dimensions: "70 cm de alto × 73 cm de diámetro", edition: "Pieza única", className: "object-6", kind: "single", images: withImages("lo-atamos-con-alambre-obra") },
   { slug: "fuente-agua-quieta", title: "La forma del agua quieta", year: "2026", material: "Arcilla local recolectada, piedras naturales y esmalte", dimensions: "71 cm de alto × 40 cm de diámetro", edition: "Pieza única", className: "object-1", kind: "single", images: withImages("fuente-agua-quieta") },
+  {
+    slug: "ctonia",
+    title: "Ctonia",
+    year: "2026",
+    material: "Caolín silvestre, cerámica, metal, pizarra y materiales naturales recolectados",
+    dimensions: "23 × 18 × 16 cm",
+    edition: "Pieza única",
+    className: "object-2",
+    kind: "single",
+    images: withImages("ctonia"),
+    statement: [
+      "En Ctonia, Brenda Ranieri crea una composición con materiales del territorio recolectados por ella misma, como caolín silvestre, metal y pizarra, junto con piedras de diseño propio. La pieza surge de un proceso de observación, deriva y trabajo de campo que concibe la materia como un archivo activo del territorio: un cuerpo capaz de contener historias geológicas, transformaciones humanas y memorias latentes. El título remite a lo ctónico, a las fuerzas y materias vinculadas con la profundidad de la tierra, que en la obra emergen como presencias activas.",
+      "La obra se inscribe en una investigación en torno a la postnaturaleza y a la continuidad entre materia, técnica, cuerpos y paisaje. Como se plantea en La condición postnatural: «Una mirada postnatural trataría, pues, de desarticular las precondiciones epistemológicas y los prejuicios culturales que aún nos llevan a establecer una distinción ontológica entre lo natural y lo artificial, y que nos han conducido a este escenario de crisis que está marcando nuestro presente. Tal vez, al difuminar esta línea, al abandonar la distinción entre lo natural y lo artificial, y si pasamos a incluirnos en un todo complejo que incluya humanos, otros-que-humanos, geologías, tecnologías, materias y cuerpos, podremos salir de esa trampa letal en la que nos encontramos».",
+      "Desde esta perspectiva, Ctonia configura un cuerpo híbrido en el que lo geológico, lo cerámico y lo industrial participan de una misma ecología material. El caolín, las piedras, la pizarra, el metal y el gesto de la artista comparecen como agentes portadores de temporalidades y capacidades propias. Sus encuentros, fricciones y transformaciones construyen una materialidad situada, atravesada tanto por las condiciones del territorio como por los procesos técnicos desarrollados en el taller.",
+      "La pieza propone una lectura expandida del paisaje, entendido como una trama de relaciones entre procesos geológicos, acciones humanas, tecnologías y formas de vida más-que-humanas. La práctica escultórica se convierte así en una forma de conocimiento y vinculación: recolectar, formular, modelar y ensamblar son gestos que acercan la materia y permiten atender a las interdependencias que configuran el presente.",
+    ],
+  },
 ];
 
 // A.34 was retired from the public archive. Codes remain tied to the original
@@ -81,7 +99,7 @@ export function artworkCode(artwork: Artwork) {
 }
 
 const archiveOrder = [
-  1, 2, 35, 3, 4, 5, 6, 7, 8, 37, 9, 10, 11,
+  40, 1, 2, 35, 3, 4, 5, 6, 7, 8, 37, 9, 10, 11,
   12, 13, 14, 38, 15, 16, 17, 18, 19, 20, 39, 21,
   22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 36,
 ];
@@ -89,6 +107,7 @@ const archiveOrder = [
 export const artworkArchive = archiveOrder.filter((number) => number !== 34).map((number) => artworkRecords[number - 1]);
 
 export const homeArtworkSlugs = [
+  "ctonia",
   "vasija-2",
   "materia-solidificandose",
   "antes-del-rayo",

@@ -21,7 +21,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const code = artwork ? artworkCode(artwork) : "";
   if (!artwork) return {};
   const title = `${artwork.title} (${code}) | Brenda Ranieri`;
-  const description = `${artwork.title}, ${artwork.year}. ${artwork.material}. Obra de la artista visual y ceramista Brenda Ranieri.`;
+  const description = artwork.statement?.[0] ?? `${artwork.title}, ${artwork.year}. ${artwork.material}. Obra de la artista visual y ceramista Brenda Ranieri.`;
   const url = `/selected-artworks/${artwork.slug}`;
   return {
     title,
@@ -57,13 +57,17 @@ export default async function ArtworkPage({ params, searchParams }: Props) {
             <div className="piece-facts"><p>{language === "es" ? "Ficha técnica" : "Technical details"}</p><h1 id="artwork-title">{code}</h1><dl><div><dt>{language === "es" ? "Año" : "Year"}</dt><dd>{artwork.year}</dd></div><div><dt>{language === "es" ? "Materiales" : "Materials"}</dt><dd>{artworkMaterial(artwork.material, language)}</dd></div><div><dt>{language === "es" ? "Dimensiones" : "Dimensions"}</dt><dd>{artworkDimensions(artwork.dimensions, language)}</dd></div>{(artwork.edition || artwork.kind === "family") && <div><dt>{language === "es" ? "Tipo" : "Type"}</dt><dd>{artworkEdition(artwork.edition, artwork.kind, language)}</dd></div>}</dl></div>
           </section>
         </section>
+        {artwork.statement && <section className="piece-statement" aria-labelledby="piece-statement-title">
+          <header><span>{language === "es" ? "Obra" : "Artwork"}</span><h2 id="piece-statement-title">{artwork.title}</h2><p>Brenda Ranieri, {artwork.year}</p></header>
+          <div className="piece-statement-copy">{artwork.statement.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}</div>
+        </section>}
         {images.length > 1 && <section className={`piece-gallery ${artwork.kind === "family" ? "is-family" : ""} ${images.length > 4 ? "is-dense" : ""}`} aria-label={language === "es" ? `Más imágenes de ${code}` : `More images of ${code}`}>
           {images.slice(1).map((image, imageIndex) => <figure key={image.src}><span>{code}.{imageIndex + 2}</span><ZoomableArtworkImage image={image} sizes="(max-width: 760px) 100vw, 45vw" /></figure>)}
         </section>}
         {relatedProject && projectSlug && <aside className="piece-related-project"><span>{language === "es" ? "Proyecto relacionado" : "Related project"}</span><Link href={localizedHref(`/projects/${projectSlug}`, language)}>{language === "es" ? relatedProject.titleEs : relatedProject.titleEn} <ArrowIcon /></Link></aside>}
         <nav className="artwork-pagination" aria-label={language === "es" ? "Pieza anterior y siguiente" : "Previous and next work"}><Link href={localizedHref(`/selected-artworks/${previous.slug}`, language)}>← {artworkCode(previous)}</Link><Link href={localizedHref("/selected-artworks", language)}>{language === "es" ? "Todas las piezas" : "All works"}</Link><Link href={localizedHref(`/selected-artworks/${next.slug}`, language)}>{artworkCode(next)} →</Link></nav>
       </main>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "VisualArtwork", name: artwork.title, identifier: code, dateCreated: artwork.year, artMedium: artwork.material, size: artwork.dimensions, creator: { "@type": "Person", name: "Brenda Ranieri", url: "https://brendaranieri.art" }, image: images.map((image) => new URL(image.src, "https://brendaranieri.art").toString()), url: `https://brendaranieri.art/selected-artworks/${artwork.slug}` }).replaceAll("<", "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "VisualArtwork", name: artwork.title, identifier: code, description: artwork.statement?.[0], dateCreated: artwork.year, artMedium: artwork.material, size: artwork.dimensions, creator: { "@type": "Person", name: "Brenda Ranieri", url: "https://brendaranieri.art" }, image: images.map((image) => new URL(image.src, "https://brendaranieri.art").toString()), url: `https://brendaranieri.art/selected-artworks/${artwork.slug}` }).replaceAll("<", "\\u003c") }} />
       <footer className="archive-footer"><FooterContact /><div className="language-switch"><Link className={language === "en" ? "active" : ""} href="?lang=en">EN</Link><span>/</span><Link className={language === "es" ? "active" : ""} href="?lang=es">ES</Link></div></footer>
     </>
   );

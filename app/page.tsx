@@ -115,7 +115,7 @@ export default function Home() {
         </section>
 
         <section className="section artworks" id="works" aria-labelledby="works-title">
-          <div className="section-title"><h2 id="works-title">{t.works}</h2><div className="section-actions"><span>01—06</span><Link href={localizedHref("/selected-artworks", language)}>{language === "es" ? "Ver todas" : "View all"} <ArrowIcon /></Link></div></div>
+          <div className="section-title"><h2 id="works-title">{t.works}</h2><div className="section-actions"><span>01—{String(homeArtworks.length).padStart(2, "0")}</span><Link href={localizedHref("/selected-artworks", language)}>{language === "es" ? "Ver todas" : "View all"} <ArrowIcon /></Link></div></div>
           <div className="artwork-ledger">
             {homeArtworks.map((artwork) => {
               const cover = artwork.images?.[homeArtworkCover[artwork.slug] ?? 0];
