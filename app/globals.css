@@ -365,6 +365,23 @@ p,li,dd{font-weight:300}
 .oax-project-feature.is-opening-feature{margin-bottom:52px!important}
 @media(max-width:760px){.oax-compact-block>header.is-title-only{grid-template-columns:28px 1fr;margin-bottom:20px}.oax-compact-block>header.is-title-only h2{grid-column:2}.oax-project-feature{width:100%}.oax-masonry-grid,.oax-masonry-grid.is-opening{columns:2;column-gap:6px}.oax-inline-copy{grid-template-columns:1fr;margin:30px 0;padding-bottom:25px;gap:24px}.oax-inline-copy>div{font-size:16px}}
 @media(max-width:760px){.oax-project-feature.is-opening-feature{margin-bottom:36px!important}}
+.oax-project-opening{display:grid;grid-template-columns:minmax(0, 68fr) minmax(0, 32fr);align-items:start;gap:24px}
+.oax-project-opening .oax-block-index{grid-template-columns:1fr}
+.oax-project-opening .oax-block-index a{min-height:76px;padding:12px;border-right:0;border-bottom:1px solid var(--line)}
+.oax-project-opening .oax-block-index a:last-child{border-bottom:0}
+#oax-project .is-title-only h2{grid-column:1/-1}
+#oax-bid .oax-masonry-grid img{filter:contrast(1.07) brightness(1.015) saturate(1.07)}
+#oax-project{padding-bottom:0}
+#oax-project .oax-inline-copy,#oax-texto-sala .oax-inline-copy{margin-bottom:0;padding-bottom:18px;border-bottom:none}
+#oax-project .oax-inline-copy{padding-top:0;border-top:none}
+#oax-bid{padding-bottom:0}
+#oax-bid,#oax-open-studio{padding-top:20px}
+#oax-bid>header{row-gap:12px;margin-bottom:clamp(22px,3vw,40px)}
+.oax-compact-block>header>.oax-bid-visit{grid-column:2/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px;padding-top:12px;font:400 11px/1.5 var(--font-text);letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+.oax-compact-block>header>.oax-bid-visit p{margin:0;font:inherit}
+.oax-bid-visit strong{font-weight:700}
+#oax-bid .oax-bid-visit a{font:400 11px/1.5 var(--font-text);letter-spacing:.07em;color:var(--muted);text-transform:uppercase;text-decoration:underline;text-underline-offset:.22em}
+@media(max-width:760px){.oax-project-opening{grid-template-columns:1fr;gap:14px}}
 
 
 /* Editorial round two: chronology, bleed imagery and unified practice pages */

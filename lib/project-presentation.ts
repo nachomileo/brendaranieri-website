@@ -12,8 +12,8 @@ const editorialProjects: Record<string, Record<ProjectLanguage, EditorialProject
     es: entry("solo-shows", 202609, "La forma del agua quieta", ["Solo show", "Galería Lapislázuli, Madrid", "Jun–sept 2026"]),
   },
   "oax-car-38-57": {
-    en: entry("biennial", 202600, "OAX-CAR-38-57", ["Ibero-American Design Biennial 2026 (BID26 / DiMaD)", "Ibero-America and Carabanchel: Dialogues Through Design 2026", "2025–2026"]),
-    es: entry("biennial", 202600, "OAX-CAR-38-57", ["Bienal Iberoamericana de Diseño 2026 (BID26 / DiMaD)", "Iberoamérica y Carabanchel: diálogos desde el diseño 2026", "2025–2026"]),
+    en: entry("biennial", 202611, "OAX-CAR-38-57", ["Ibero-American Design Biennial 2026 (BID26 / DiMaD)", "Ibero-America and Carabanchel: Dialogues Through Design 2026", "2025–2026"]),
+    es: entry("biennial", 202611, "OAX-CAR-38-57", ["Bienal Iberoamericana de Diseño 2026 (BID26 / DiMaD)", "Iberoamérica y Carabanchel: diálogos desde el diseño 2026", "2025–2026"]),
   },
   "cosas-que-cargan-cosas": {
     en: entry("group-shows", 202605, "Things That Carry Things", ["Group show", "Ventana Project / Doble Erre galleries, Madrid", "25 Apr–30 May 2026"]),

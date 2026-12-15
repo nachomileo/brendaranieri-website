@@ -53,8 +53,8 @@ const copy = {
 
 const sections = ["projects", "bio", "works", "processes", "shared", "notes"] as const;
 const homeProjectOrder = [
-  "la-forma-del-agua-quieta",
   "oax-car-38-57",
+  "la-forma-del-agua-quieta",
   "cosas-que-cargan-cosas",
   "el-botijo-revisitado",
   "bioceramica-a-base-de-residuos-de-cafe",

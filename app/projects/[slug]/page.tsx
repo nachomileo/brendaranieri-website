@@ -85,7 +85,15 @@ export default async function ProjectPage({ params, searchParams }: Props) {
           <div className={`project-showcase-heading ${project.slug === "oax-car-38-57" ? "numeric-project-title" : ""}`}><p>{categoryLabels[presentation.category]} · {presentation.lines.at(-1)}</p><h1 id="project-title">{presentation.title}</h1></div>
         </section>
         {project.slug === "oax-car-38-57" ? (
-          <OaxProjectBlocks project={project} images={oaxProjectImages} rayograms={oaxRayograms} fieldArchive={oaxFieldArchive} language={language} />
+          <OaxProjectBlocks
+            project={project}
+            images={oaxProjectImages}
+            rayograms={oaxRayograms}
+            fieldArchive={oaxFieldArchive}
+            studio={loadOaxFolder("montaje-taller", "Montaje de OAX-CAR-38-57 en el taller")}
+            exhibition={loadOaxFolder("exposicion-bid", "OAX-CAR-38-57 en la exposición de la BID")}
+            language={language}
+          />
         ) : <>
         <nav className="oax-block-index project-block-index" aria-label={`Índice de ${presentation.title}`}>
           <a href="#project-information"><span>01</span><strong>{language === "es" ? "Contexto e información" : "Context and information"}</strong><small>{language === "es" ? "Ficha y texto del proyecto" : "Project facts and text"}</small></a>

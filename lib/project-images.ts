@@ -5,6 +5,15 @@ export type ProjectImage = ManifestImage & { src: string };
 
 const manifest = imageManifest as Record<string, ManifestImage[]>;
 
+const oaxBidCover: ProjectImage = {
+  source: "Expo - Iberoamérica y Carabanchel 2026-1.jpg",
+  file: "exposicion-bid/expo-iberoamerica-y-carabanchel-2026-1.webp",
+  src: "/images/projects/oax-car-38-57/exposicion-bid/expo-iberoamerica-y-carabanchel-2026-1.webp",
+  alt: "Vista completa de la instalación OAX-CAR-38-57 en la exposición de la BID",
+  width: 2200,
+  height: 1468,
+};
+
 // Preserve source files while excluding confirmed visual duplicates from the
 // public galleries. Keeping this explicit also preserves editorial ordering.
 const duplicateExclusions: Record<string, Set<string>> = {
@@ -38,12 +47,14 @@ export function getProjectImages(slug: string): ProjectImage[] {
 
 export function getHomeProjectImages(slug: string) {
   const projectImages = getProjectImages(slug);
+  if (slug === "oax-car-38-57") return [oaxBidCover, ...projectImages.filter((image) => image.home)];
   const selection = homeSelections[slug];
   if (!selection) return projectImages.filter((image) => image.home);
   return selection.flatMap((filename) => projectImages.filter((image) => image.file === filename));
 }
 
 export function getProjectCover(slug: string) {
+  if (slug === "oax-car-38-57") return oaxBidCover;
   const projectImages = getProjectImages(slug);
   return projectImages.find((image) => image.file === preferredCovers[slug]) ?? projectImages[0];
 }
