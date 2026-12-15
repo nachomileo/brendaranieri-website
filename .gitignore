@@ -3,7 +3,7 @@ node_modules/
 .pnpm-store/
 
 # Local source content (original, unoptimized media)
-/content/
+/content
 
 # Next.js build output
 .next/
