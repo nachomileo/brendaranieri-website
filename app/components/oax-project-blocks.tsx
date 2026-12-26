@@ -32,14 +32,15 @@ export function OaxProjectBlocks({ project, images, rayograms, fieldArchive, stu
     "expo-iberoamerica-y-carabanchel-2026-9.webp", "expo-iberoamerica-y-carabanchel-2026-29.webp",
     "iberoameca-carabanchel-inauguracion-152.webp",
     "iberoameca-carabanchel-inauguracion-60.webp", "photo-2026-10-31-11-00-48.webp",
+    "expo-bid-oax-car-38-57-totem.webp",
   ]);
   const filename = (image: OaxImage) => image.src.split("/").at(-1) ?? "";
-  const generalNames = new Set([1, 2, 20, 23, 3, 89].map((number) => `expo-iberoamerica-y-carabanchel-2026-${number}.webp`));
+  const generalNames = new Set(["expo-bid-oax-car-38-57-instalacion.webp", ...[1, 2, 20, 23, 3, 89].map((number) => `expo-iberoamerica-y-carabanchel-2026-${number}.webp`)]);
   const published = exhibition.filter((image) => !removed.has(filename(image)));
   const views = published.filter((image) => generalNames.has(filename(image)));
   const details = published.filter(({ src }) => src.includes("/expo-") && !generalNames.has(src.split("/").at(-1) ?? ""));
   const opening = published.filter(({ src }) => !src.includes("/expo-"));
-  const cover = selectFeature(views, "expo-iberoamerica-y-carabanchel-2026-1.webp");
+  const cover = selectFeature(views, "expo-bid-oax-car-38-57-instalacion.webp");
   const mixedPhotos = Array.from({ length: Math.max(views.length, details.length, opening.length) }, (_, index) =>
     [views[index], opening[index], details[index]].filter((image): image is OaxImage => Boolean(image)),
   ).flat();
