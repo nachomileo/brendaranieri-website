@@ -6,12 +6,21 @@ export type ProjectImage = ManifestImage & { src: string };
 const manifest = imageManifest as Record<string, ManifestImage[]>;
 
 const oaxBidCover: ProjectImage = {
-  source: "Expo - Iberoamérica y Carabanchel 2026-1.jpg",
-  file: "exposicion-bid/expo-iberoamerica-y-carabanchel-2026-1.webp",
-  src: "/images/projects/oax-car-38-57/exposicion-bid/expo-iberoamerica-y-carabanchel-2026-1.webp",
+  source: "1.webp",
+  file: "exposicion-bid/expo-bid-oax-car-38-57-instalacion.webp",
+  src: "/images/projects/oax-car-38-57/exposicion-bid/expo-bid-oax-car-38-57-instalacion.webp",
   alt: "Vista completa de la instalación OAX-CAR-38-57 en la exposición de la BID",
-  width: 2200,
-  height: 1468,
+  width: 2000,
+  height: 1500,
+};
+
+const oaxBidTotem: ProjectImage = {
+  source: "2.webp",
+  file: "exposicion-bid/expo-bid-oax-car-38-57-totem.webp",
+  src: "/images/projects/oax-car-38-57/exposicion-bid/expo-bid-oax-car-38-57-totem.webp",
+  alt: "Tótem de vasijas cerámicas, ladrillo y caolín de OAX-CAR-38-57 en la exposición de la BID",
+  width: 1500,
+  height: 2000,
 };
 
 // Preserve source files while excluding confirmed visual duplicates from the
@@ -47,7 +56,7 @@ export function getProjectImages(slug: string): ProjectImage[] {
 
 export function getHomeProjectImages(slug: string) {
   const projectImages = getProjectImages(slug);
-  if (slug === "oax-car-38-57") return [oaxBidCover, ...projectImages.filter((image) => image.home)];
+  if (slug === "oax-car-38-57") return [oaxBidCover, oaxBidTotem, ...projectImages.filter((image) => image.home && image.file !== "home-05.webp")];
   const selection = homeSelections[slug];
   if (!selection) return projectImages.filter((image) => image.home);
   return selection.flatMap((filename) => projectImages.filter((image) => image.file === filename));
