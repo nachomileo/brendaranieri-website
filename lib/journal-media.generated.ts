@@ -179,11 +179,56 @@ export const rayogramWorkshopV2: JournalImage[] = [
   { src: "/images/journal/diary/shared-rayograms-v2/rayogramWorkshop-08.webp", alt: "Taller de rayogramas en Fresca. La Nave, registro 08", width: 1800, height: 2400 },
 ];
 
-export const rayogramEditionV2: JournalImage[] = [
-  { src: "/images/journal/diary/shared-rayograms-v2/rayogramEdition-01.webp", alt: "Proceso de autoedición de Ese instante de luz, registro 01", width: 2400, height: 1800 },
-  { src: "/images/journal/diary/shared-rayograms-v2/rayogramEdition-02.webp", alt: "Proceso de autoedición de Ese instante de luz, registro 02", width: 2400, height: 1800 },
-  { src: "/images/journal/diary/shared-rayograms-v2/rayogramEdition-03.webp", alt: "Proceso de autoedición de Ese instante de luz, registro 03", width: 2400, height: 1800 },
-  { src: "/images/journal/diary/shared-rayograms-v2/rayogramEdition-04.webp", alt: "Proceso de autoedición de Ese instante de luz, registro 04", width: 2400, height: 1800 },
+export const instanteAutoedicion: JournalImage[] = [
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-01.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 01", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-02.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 02", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-03.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 03", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-04.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 04", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-05.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 05", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-06.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 06", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-07.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 07", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-08.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 08", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-09.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 09", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/autoedicion-10.webp", alt: "Sesión de autoedición colectiva de Ese instante de luz, registro 10", width: 2000, height: 1500 },
+];
+
+export const instanteOpenStudio: JournalImage[] = [
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-01.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 01", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-02.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 02", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-03.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 03", width: 2000, height: 1493 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-04.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 04", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-05.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 05", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-06.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 06", width: 1500, height: 2000 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-07.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 07", width: 1500, height: 2000 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-08.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 08", width: 1500, height: 2000 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-09.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 09", width: 1500, height: 2000 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-10.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 10", width: 1500, height: 2000 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-11.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 11", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-12.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 12", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-13.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 13", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-14.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 14", width: 2000, height: 1500 },
+  { src: "/images/journal/diary/ese-instante-de-luz/open-studio-15.webp", alt: "Open studio de Ese instante de luz en Fresca. La Nave, registro 15", width: 2000, height: 1500 },
+];
+
+export const instantePresentacion: JournalImage[] = [
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-01.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 01", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-02.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 02", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-03.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 03", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-04.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 04", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-05.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 05", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-06.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 06", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-07.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 07", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-08.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 08", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-09.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 09", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/presentacion-10.webp", alt: "Presentación de Ese instante de luz en la Biblioteca Luis Rosales, Cruza Carabanchel, registro 10", width: 2000, height: 1333 },
+];
+
+export const instanteRutas: JournalImage[] = [
+  { src: "/images/journal/diary/ese-instante-de-luz/rutas-01.webp", alt: "Ruta de mediación de Cruza Carabanchel, registro 01", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/rutas-02.webp", alt: "Ruta de mediación de Cruza Carabanchel, registro 02", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/rutas-03.webp", alt: "Ruta de mediación de Cruza Carabanchel, registro 03", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/rutas-04.webp", alt: "Ruta de mediación de Cruza Carabanchel, registro 04", width: 2000, height: 1333 },
+  { src: "/images/journal/diary/ese-instante-de-luz/rutas-05.webp", alt: "Ruta de mediación de Cruza Carabanchel, registro 05", width: 2000, height: 1333 },
 ];
 
 export const rayogramClayV2: JournalImage[] = [
