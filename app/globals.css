@@ -1083,3 +1083,18 @@ html,body,button,input,textarea,select{font-family:var(--font-text)}
   .footer-signature{display:inline-flex!important;color:var(--ink)!important;opacity:1!important}
   .site-footer .footer-contact,.archive-footer .footer-contact{padding-left:38px}
 }
+
+/* Intro text that opens a group of integrated galleries (e.g. a publication inside a collective narrative). */
+.practice-collection.is-integrated.has-intro{margin-top:96px}
+.practice-collection-intro{display:grid;grid-template-columns:40px minmax(0,1fr);gap:8px 24px;margin:0 0 30px;padding-top:12px;border-top:1px solid var(--line)}
+.practice-collection-intro>h3,.practice-collection-intro>p,.practice-collection-intro-copy{grid-column:2}
+.practice-collection-intro>h3{margin:0;font:300 clamp(22px,2.2vw,32px)/1.05 var(--font-display)}
+.practice-collection-intro>p{margin:0;font:400 10px/1.3 var(--font-text);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.practice-collection-intro-copy{max-width:1180px;padding-top:18px;columns:2;column-gap:clamp(36px,5vw,90px)}
+.practice-collection-intro-copy p{margin:0 0 1em;break-inside:avoid;font:400 clamp(15px,1.15vw,18px)/1.5 var(--font-text)}
+@media(max-width:760px){
+  .practice-collection.is-integrated.has-intro{margin-top:64px}
+  .practice-collection-intro{grid-template-columns:26px 1fr;gap:6px 12px}
+  .practice-collection-intro-copy{columns:1}
+  .practice-collection-intro-copy p{font-size:16px}
+}
