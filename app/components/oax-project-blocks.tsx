@@ -35,12 +35,12 @@ export function OaxProjectBlocks({ project, images, rayograms, fieldArchive, stu
     "expo-bid-oax-car-38-57-totem.webp",
   ]);
   const filename = (image: OaxImage) => image.src.split("/").at(-1) ?? "";
-  const generalNames = new Set(["expo-bid-oax-car-38-57-instalacion.webp", ...[1, 2, 20, 23, 3, 89].map((number) => `expo-iberoamerica-y-carabanchel-2026-${number}.webp`)]);
+  const generalNames = new Set(["expo-bid-oax-car-38-57-instalacion-agua.webp", ...[1, 2, 20, 23, 3, 89].map((number) => `expo-iberoamerica-y-carabanchel-2026-${number}.webp`)]);
   const published = exhibition.filter((image) => !removed.has(filename(image)));
   const views = published.filter((image) => generalNames.has(filename(image)));
   const details = published.filter(({ src }) => src.includes("/expo-") && !generalNames.has(src.split("/").at(-1) ?? ""));
   const opening = published.filter(({ src }) => !src.includes("/expo-"));
-  const cover = selectFeature(views, "expo-bid-oax-car-38-57-instalacion.webp");
+  const cover = selectFeature(views, "expo-bid-oax-car-38-57-instalacion-agua.webp");
   const mixedPhotos = Array.from({ length: Math.max(views.length, details.length, opening.length) }, (_, index) =>
     [views[index], opening[index], details[index]].filter((image): image is OaxImage => Boolean(image)),
   ).flat();

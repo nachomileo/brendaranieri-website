@@ -7,11 +7,11 @@ const manifest = imageManifest as Record<string, ManifestImage[]>;
 
 const oaxBidCover: ProjectImage = {
   source: "1.webp",
-  file: "exposicion-bid/expo-bid-oax-car-38-57-instalacion.webp",
-  src: "/images/projects/oax-car-38-57/exposicion-bid/expo-bid-oax-car-38-57-instalacion.webp",
-  alt: "Vista completa de la instalación OAX-CAR-38-57 en la exposición de la BID",
-  width: 2000,
-  height: 1500,
+  file: "exposicion-bid/expo-bid-oax-car-38-57-instalacion-agua.webp",
+  src: "/images/projects/oax-car-38-57/exposicion-bid/expo-bid-oax-car-38-57-instalacion-agua.webp",
+  alt: "Instalación OAX-CAR-38-57 en la exposición de la BID: tótem de vasijas cerámicas, estructura metálica y bandeja con agua",
+  width: 1536,
+  height: 1024,
 };
 
 const oaxBidTotem: ProjectImage = {
